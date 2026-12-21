@@ -1,5 +1,4 @@
 ## Hi there 👋 I'm Amey Patil
-😄 Pronouns: He/Him
 
 First-year BSc student in Artificial Intelligence and Data at DTU.
 
