@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi there 👋 I'm Amey Patil
+😄 Pronouns: He/Him
 
-<!--
-**ameyzment/ameyzment** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year BSc student in Artificial Intelligence and Data at DTU.
 
-Here are some ideas to get you started:
+## Currently building
+- Python and data analysis skills
+- [python-exam-patterns](https://github.com/ameyzment/python-exam-patterns) — core Python patterns from exam preparation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Next
+- Data project with pandas and matplotlib
+- SQL and Excel for data work
+- Microsoft AI-901 certification
+
+## Languages
+Danish and English (C1)
+
+📫 How to reach me: amey2503gmail.com
+
+
